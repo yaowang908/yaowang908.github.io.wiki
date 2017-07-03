@@ -1,2 +1,0 @@
-# A bucket holding thoughts.
-
